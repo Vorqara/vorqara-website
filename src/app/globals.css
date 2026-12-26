@@ -54,3 +54,20 @@ img,svg,video,canvas{max-width:100%}
  .vq-footer-brand,.vq-footer-column:last-child{grid-column:auto}
  .vq-contact-card{padding:16px}
 }
+
+
+/* Pricing tables: semantic, readable and horizontally scrollable on small screens */
+.vq-table-wrap{width:100%;overflow-x:auto;border:1px solid var(--vq-line);border-radius:12px;background:rgba(8,15,28,.72);overscroll-behavior-inline:contain}
+.vq-table-wrap:focus-visible{outline:2px solid #67e8f9;outline-offset:4px}
+.vq-table{width:100%;min-width:1080px;border-collapse:collapse;text-align:left;font-size:13px;line-height:1.7}
+.vq-table caption{text-align:left;padding:16px 18px;color:#91a4bd;font-size:12px;border-bottom:1px solid var(--vq-line)}
+.vq-table thead{background:#101d32}
+.vq-table th,.vq-table td{padding:17px 18px;vertical-align:top;border-bottom:1px solid var(--vq-line);color:#cbd5e1}
+.vq-table thead th{color:#eaf3ff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.vq-table tbody th{min-width:155px;color:#f8fafc;font-weight:700}
+.vq-table tbody td{min-width:190px}
+.vq-table tbody tr:last-child th,.vq-table tbody tr:last-child td{border-bottom:0}
+.vq-table tbody tr:hover{background:rgba(59,130,246,.055)}
+.vq-table-sub{display:block;margin-top:4px;color:#7f9ab9;font-size:11px;font-weight:500}
+.vq-table strong{color:#f1f7ff}
+@media(max-width:650px){.vq-table{min-width:980px}.vq-table th,.vq-table td{padding:14px}}
