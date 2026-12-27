@@ -55,4 +55,5 @@ course("Spark AI Security Architecture & Governance","Expert","Design governed A
 ];
 
 export function getAcademyTrack(slug:string){return academyTracks.find(track=>track.slug===slug)}
-export function getAcademyCourse(track:AcademyTrack,title:string){return track.courses.find(item=>item.title===decodeURIComponent(title))}
+export function academyCourseSlug(title:string){return title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"")}
+export function getAcademyCourse(track:AcademyTrack,slug:string){return track.courses.find(item=>academyCourseSlug(item.title)===slug)}
