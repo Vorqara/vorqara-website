@@ -1,7 +1,7 @@
 import {Activity,ArrowDownRight,ArrowUpRight,CheckCircle2,Clock3,LockKeyhole,ShieldCheck} from "lucide-react";
 import type {Product} from "@/lib/products";
 
-const metricSets:Record<string,[string,string,string][]> = {
+const metricSets:Record<string,string[][]> = {
   flock:[["Managed devices","Fleet inventory"],["Posture overview","Device health"],["Policy coverage","Fleet controls"]],
   entry:[["Identity directory","People & services"],["Access policies","Authentication"],["Lifecycle activity","Governance"]],
   keybox:[["Privileged accounts","Credential vault"],["Access requests","Approval queue"],["Session oversight","Audit activity"]],
