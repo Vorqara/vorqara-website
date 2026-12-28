@@ -1,5 +1,5 @@
 import Link from "next/link";
-import {ArrowUpRight,ClipboardCheck,Database,FileShield,KeyRound,LockKeyhole,Network,ShieldCheck,Users} from "lucide-react";
+import {ArrowUpRight,ClipboardCheck,Database,KeyRound,LockKeyhole,Network,ShieldCheck,Users} from "lucide-react";
 import {PageFrame,PageIntro} from "@/components/site-shell";
 import {pageMetadata} from "@/lib/metadata";
 
