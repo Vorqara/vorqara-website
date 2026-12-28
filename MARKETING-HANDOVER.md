@@ -19,7 +19,7 @@ Vision: Build the products. Empower the enterprises. Certify the professionals. 
 Do not publish removed concepts Vorqara Shield, Vorqara Workspace or Vorqara Cloud. Complete trademark clearance for the six working names before filing or investing in extensive product collateral.
 
 ## Website map
-Home; Vorqara One; six product pages; industry solutions; enterprise deployment; pricing and licensing; partner programme; MSP programme; Academy; resources; about; security and trust; contact; privacy, terms and cookies.
+Home; Vorqara One; six product pages; industry solutions; enterprise deployment; pricing and licensing; partner programme; MSP programme; Academy; expanded resources and insights hub; Trust Centre; about; contact; privacy, terms and cookies.
 
 ## Messaging and claims governance
 1. Do not claim certification, independent audit, general availability or compliance with a named standard without documentary evidence.
@@ -30,14 +30,16 @@ Home; Vorqara One; six product pages; industry solutions; enterprise deployment;
 6. Do not publish security architecture details, vulnerabilities, credentials or non-public roadmap material.
 7. Use the exact product names Flock, Entry, Keybox, Forge, Beacon and Spark, prefixed by Vorqara.
 8. Avoid absolute claims such as “unbreakable”, “100% secure” or unsupported “world-leading” statements.
+9. Trust Centre content describes engineering principles and current disclosure practices. Do not imply independent assurance, certification, audited controls or regulatory compliance unless evidence is approved for publication.
 
 ## Lead workflow
-The contact form submits to `/api/contact` and sends through Resend when the three required environment variables are configured. Otherwise visitors receive an email fallback.
+The contact form submits to `/api/contact` and sends through Resend when the three required environment variables are configured. The form now captures enquiry type, product interest, approximate organisation size, preferred deployment model and approximate endpoints, identities or managed-customer scale, in addition to name, work email, organisation and message.
 - Review enquiries every business day and acknowledge promptly.
 - Record source, campaign, product interest, organisation, country, owner and next action in the company CRM.
 - Route enterprise opportunities to business development and technical discovery.
 - Route partner/MSP applications to channel management and training enquiries to Academy operations.
 - Do not send marketing email without appropriate consent and unsubscribe handling.
+- Do not treat form submissions as marketing consent.
 
 ## SEO and publishing checklist
 For each new page/campaign: one clear H1; logical H2/H3; unique title and description; canonical URL; descriptive slug; internal links; image alt text; compressed images; mobile and keyboard checks; factual review; working CTA; sitemap update. Use UTM conventions for campaigns. Avoid duplicate or keyword-stuffed pages.
@@ -54,7 +56,7 @@ The website is connected to GitHub and Vercel. It does not currently include a n
 Do not give an agency unrestricted production deployment or secret access. Use named accounts and least-privilege GitHub permissions.
 
 ## CMS recommendation
-Before the agency begins publishing frequently, select and integrate a headless CMS such as Sanity or another approved platform. Require role-based editors, drafts, approvals, scheduled publishing, reusable page sections, SEO fields, image management, redirects and audit history. The current resources page is a knowledge-centre landing page, not a publishing dashboard. Do not represent it as a CMS.
+The resources page is now a curated knowledge-centre index linking to the product library, enterprise architecture, Trust Centre, solutions, Academy and partner programme. It is not a CMS or a regularly published editorial blog. Before the agency begins publishing frequently, select and integrate a headless CMS such as Sanity or another approved platform. Require role-based editors, drafts, approvals, scheduled publishing, reusable page sections, SEO fields, image management, redirects and audit history. Keep the CMS decision separate from the current website enhancements.
 
 ## Analytics and privacy
 Do not add analytics or advertising pixels until the provider is selected, privacy impact reviewed and the Cookie Notice and any required consent controls updated. Avoid collecting sensitive personal data through marketing forms.
