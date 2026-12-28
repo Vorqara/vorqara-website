@@ -12,7 +12,7 @@ const principles=[
  {icon:LockKeyhole,title:"Controlled administrative actions",text:"Sensitive operations should be authorised, appropriately approved, attributable and recorded. Human oversight remains important for consequential actions."},
  {icon:Network,title:"Customer separation",text:"Multi-organisation services must preserve tenant boundaries across identities, devices, entitlements, configuration and audit records."},
  {icon:KeyRound,title:"Deployment and customer control",text:"Deployment design considers customer infrastructure, data residency, connectivity, key management, resilience and operational responsibilities."},
- {icon:FileShield,title:"Responsible AI",text:"AI-assisted capabilities are designed around permission-aware context, evidence, data boundaries and human review. AI output should not be treated as an authoritative security decision."},
+ {icon:ClipboardCheck,title:"Responsible AI",text:"AI-assisted capabilities are designed around permission-aware context, evidence, data boundaries and human review. AI output should not be treated as an authoritative security decision."},
  {icon:ClipboardCheck,title:"Governance and assurance",text:"Security and compliance statements must be supported by current evidence. We do not imply independent certification, audit completion or regulatory compliance without documentary substantiation."}
 ];
 
